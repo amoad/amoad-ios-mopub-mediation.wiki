@@ -1,6 +1,8 @@
-Welcome to the amoad-ios-mopub-mediation wiki!
+<div>
+<img width="172" height="61" src="https://www.amoad.com/images/logo.png">
+</div>
 
-# AMoAd SDK for iOS
+# AMoAd MoPub Mediation for iOS
 
 ## 事前準備
 - [導入ガイド](SDK-導入ガイド)
