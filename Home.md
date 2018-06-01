@@ -37,13 +37,17 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ## 実装ガイド
 
-### 対応adapter
+### 対応Adapter一覧
 | 広告種類        | 対応可否 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.swift |
 | インターステイシャル広告 | AMoAdMoPubAdapterBanner.swift |
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
+
+- 各Adapter内において、AMoAd SDKで生成されるViewに対して、property等を割り当てたり、Customする事が可能です。<br/>
+- 詳しくは下記のリンク先のドキュメントをご参考ください。
+- [AMoAd iOS SDK](https://github.com/amoad/amoad-ios-sdk/wiki)
 
 ## ディスプレイ広告
 - インライン広告 [ [実装ガイド](CodingGuide) ]
