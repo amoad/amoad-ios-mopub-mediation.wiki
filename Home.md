@@ -47,13 +47,4 @@ iOS 8.0 以降、 Xcode 9 以降
 
 - 各Adapterファイルにおいて、AMoAd SDKによって生成されるViewに対して、property等を割り当てたり、カスタマイズして使用する事が可能となっております。<br/>
 - 詳しくは下記のリンク先のドキュメントをご参考にしてください。
-- [AMoAd iOS SDK](https://github.com/amoad/amoad-ios-sdk/wiki)
-
-## ディスプレイ広告
-- インライン広告 [ [実装ガイド](CodingGuide) ]
-- インタースティシャル広告 [ [実装ガイド](InterstitialCodingGuide) ]
-
-## AfiO 広告
-- インフィード AfiO 広告 [ [実装ガイド](InFeed-AfiO-Coding-Guide) ]
-- インタースティシャル AfiO 広告 [ [実装ガイド](インタースティシャル-AfiO-実装ガイド) ]
-
+## [AMoAd SDK For iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
