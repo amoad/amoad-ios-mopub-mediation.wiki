@@ -21,8 +21,8 @@
 - [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
 
 ## ディスプレイ広告
-- インライン広告 [ [概要](Inline), [実装ガイド](CodingGuide) ]
-- インタースティシャル広告 [ [概要](Interstitial), [実装ガイド](InterstitialCodingGuide) ]
+- インライン広告 [ [実装ガイド](CodingGuide) ]
+- インタースティシャル広告 [ [実装ガイド](InterstitialCodingGuide) ]
 
 ## AfiO 広告
 - インフィード AfiO 広告 [ [実装ガイド](InFeed-AfiO-Coding-Guide) ]
