@@ -23,13 +23,6 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 .1+|インタースティシャル AfiO広告 |Fullscreen
 |===
 
+ad unit作成後、 表示される　Ad unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）
+
 ## ad unitの登録
-
-[options="header"]
-|===
-|広告種類 |説明
-.1+|バナー |Gif画像を表示する
-.1+|HTML |HTMLをWebViewに表示する
-.1+|アイコン+テキスト |Gif画像とテキストを表示する
-|===
-
