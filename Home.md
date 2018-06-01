@@ -46,7 +46,7 @@ iOS 8.0 以降、 Xcode 9 以降
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
 - 各Adapterファイルにおいて、AMoAd SDKによって生成されるViewに対して、property等を割り当てたり、カスタマイズして使用する事が可能となっております。<br/>
-- 詳しくは下記のリンク先のドキュメントをご参考にしてください。
+- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
 - [AMoAd SDK For iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
 
 ## その他、関連ドキュメント
