@@ -12,8 +12,11 @@
 ### STEP2: mopub-ios-sdkの導入
 - <a href="https://github.com/mopub/mopub-ios-sdk">mopub-ios-sdk導入 参考</a>
 #### ( Swift ) Bridging Header の設定
-mopub-ios-sdk導入後、 AMoAd SDK用に用意した Bridging Header に、 <br/>
+- mopub-ios-sdk導入後、 AMoAd SDK用に用意した Bridging Header に、 <br/>
 @import MoPub; を追加してください。
+
+### STEP3: MoPubAdapterの導入
+Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ## ディスプレイ広告
 - インライン広告 [ [概要](Inline), [実装ガイド](CodingGuide) ]
