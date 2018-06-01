@@ -5,7 +5,7 @@
 # AMoAd MoPub Mediation for iOS
 
 ## 事前準備
-- <a href="https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89"></a>
+- <a href="https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89">AMoAd SDK導入ガイド</a>
 
 ## ディスプレイ広告
 - インライン広告 [ [概要](Inline), [実装ガイド](CodingGuide) ]
