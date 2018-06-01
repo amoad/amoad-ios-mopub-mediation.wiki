@@ -18,7 +18,7 @@
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: MoPub管理画面での各種設定
-- [管理画面ガイド]( Mediation-管理画面ガイド )
+- [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
 
 ## ディスプレイ広告
 - インライン広告 [ [概要](Inline), [実装ガイド](CodingGuide) ]
