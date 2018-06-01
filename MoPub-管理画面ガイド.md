@@ -12,5 +12,16 @@
 
 App登録後、 Apps → App一覧より、登録したAppを選択　→ New ad unit より、 ad unitの作成を行ってください。
 
+=== ad unit Format対応一覧
+ad unit作成時に、それぞれに対応したFormatを選択してください。
+
+[options="header"]
+|===
+|Format種類 |説明
+.1+|インライン広告 |Banner320x50
+.1+|インターステイシャル広告 |Fullscreen
+.1+|インフィード AfiO広告 |Banner320x50
+.1+|インタースティシャル AfiO広告 |Fullscreen
+|===
 
 
