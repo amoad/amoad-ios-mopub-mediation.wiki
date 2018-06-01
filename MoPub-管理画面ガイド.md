@@ -29,3 +29,5 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。<br/>
 また、追加後に追加したネットワークのEnabledがONになっているか確認してください。
 
+## Segmentの設定
+Segments > Global Segment一覧で、作成したad unit一覧に対し、AMoAdのネットワークのEnabledがONになっているか確認してください。
