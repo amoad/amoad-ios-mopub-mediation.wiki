@@ -29,5 +29,16 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。<br/>
 また、追加後に追加したネットワークのEnabledがONになっているか確認してください。
 
+・ Eventとjsonデータの登録
+広告種類によって、それぞれEventとjsonデータを登録してください。
+
+| 広告種類        | Custom Event Class | Custom Event Class Data |
+| ------------- |:-------------:| ------------- |
+| インライン広告      | AMoAdMoPubAdapterBanner | {"sid": "sidの値を入力してください"} |
+| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial | {"sid": "sidの値を入力してください"} |
+| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewファイル名"} |
+| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio | {"sid": "sidの値を入力してください"} |
+
 ## Segmentの設定
+
 Segments > Global Segment一覧で、作成したad unit一覧に対し、AMoAdのネットワークのEnabledがONになっているか確認してください。
