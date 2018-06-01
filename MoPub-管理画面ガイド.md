@@ -23,6 +23,7 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 | インタースティシャル AfiO広告 | Fullscreen |
 
 ・ad unit作成後、表示されるAd unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）<br/>
-・Segmentsから作成したad unitのEnabledがOnになっているのを確認してください。
 
-## ad unitの登録
+## Networksの登録
+
+Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。
