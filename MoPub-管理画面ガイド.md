@@ -26,4 +26,6 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 
 ## Networksの登録
 
-Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。
+Networks > Custom networks > Custom networksからCustom SDK networkを選択し、AMoAdのネットワークを追加してください。<br/>
+また、追加後に追加したネットワークのEnabledがONになっているか確認してください。
+
