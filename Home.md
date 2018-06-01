@@ -48,3 +48,6 @@ iOS 8.0 以降、 Xcode 9 以降
 - 各Adapterファイルにおいて、AMoAd SDKによって生成されるViewに対して、property等を割り当てたり、カスタマイズして使用する事が可能となっております。<br/>
 - 詳しくは下記のリンク先のドキュメントをご参考にしてください。
 - [AMoAd SDK For iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
+
+## その他、関連ドキュメント
+- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
