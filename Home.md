@@ -35,6 +35,16 @@ iOS 8.0 以降、 Xcode 9 以降
 ### STEP4: MoPub管理画面での各種設定
 - [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
 
+## 実装ガイド
+
+### 対応adapter
+| 広告種類        | 対応可否 |
+| ------------- |:-------------:|
+| インライン広告      | AMoAdMoPubAdapterBanner.swift |
+| インターステイシャル広告 | AMoAdMoPubAdapterBanner.swift |
+| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
+| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
+
 ## ディスプレイ広告
 - インライン広告 [ [実装ガイド](CodingGuide) ]
 - インタースティシャル広告 [ [実装ガイド](InterstitialCodingGuide) ]
