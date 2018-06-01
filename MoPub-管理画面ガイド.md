@@ -22,7 +22,7 @@ ad unit作成時に、各広告に対応したFormatを選択してください�
 | インフィード AfiO広告 | Banner320x50 |
 | インタースティシャル AfiO広告 | Fullscreen |
 
-・　ad unit作成後、 表示される　Ad unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）<br/>
-・　Segments　から　作成したad unit　の　Enabled　が On　になっているのを確認してください。
+・ad unit作成後、表示されるAd unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）<br/>
+・Segmentsから作成したad unitのEnabledがOnになっているのを確認してください。
 
 ## ad unitの登録
