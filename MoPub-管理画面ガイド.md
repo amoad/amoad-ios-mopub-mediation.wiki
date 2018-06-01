@@ -6,6 +6,11 @@
 ## Appの登録
 
 アカウント作成後、 Apps → New App より、 利用されるアプリの登録を行ってください。
+- [https://app.mopub.com/apps](https://app.mopub.com/apps)
 
-## Appの登録
+## ad unitの登録
+
+App登録後、 Apps → App一覧より、登録したAppを選択　→ New ad unit より、 ad unitの作成を行ってください。
+
+
 
