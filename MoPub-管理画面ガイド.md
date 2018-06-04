@@ -36,7 +36,7 @@ Networks > Custom networks > Custom networksからCustom SDK networkを選択し
 | ------------- |:-------------:| ------------- |
 | インライン広告      | AMoAdMoPubAdapterBanner | {"sid": "sidの値を入力してください"} |
 | インターステイシャル広告 | AMoAdMoPubAdapterInterstitial | {"sid": "sidの値を入力してください"} |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewファイル名"} |
+| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "sidの値を入力してください",　"file": "viewのファイル名を入力してください"} |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio | {"sid": "sidの値を入力してください"} |
 
 ## Segmentの設定
