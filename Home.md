@@ -46,6 +46,7 @@ iOS 8.0 以降、 Xcode 9 以降
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
 - 各Adapterファイルにおいて、AMoAd SDKによって生成されるViewに対して、property等を割り当てたり、カスタマイズして使用する事が可能となっております。<br/>
+- インフィード AfiO広告は、自動更新に対応していないため、MPAdViewのstopAutomaticallyRefreshingContents()を指定してください。
 - 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
 - [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
 
