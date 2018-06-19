@@ -41,7 +41,7 @@ iOS 8.0 以降、 Xcode 9 以降
 | 広告種類        | 対応可否 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.swift |
-| インターステイシャル広告 | AMoAdMoPubAdapterBanner.swift |
+| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.swift |
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
