@@ -27,8 +27,11 @@ iOS 8.0 以降、 Xcode 9 以降
 ### STEP2: mopub-ios-sdkの導入
 - [mopub-ios-sdk導入 参考](https://github.com/mopub/mopub-ios-sdk)
 
-- Bridging Header の設定 (Swift) （ mopub-ios-sdk導入後、 AMoAd SDK用に用意した Bridging Header に
-@import MoPub; を追加してください。　）
+#### Bridging Header の設定 (Swift)
+- mopub-ios-sdk導入後、 Bridging Headerに下記コードを追加しimportしてください。
+```
+@import MoPub;
+```
 
 ### STEP3: AMoAdMoPubAdapterの導入
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
@@ -55,7 +58,12 @@ iOS 8.0 以降、 Xcode 9 以降
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
-- インフィード AfiO広告は、自動更新に対応していないため、MPAdViewのstopAutomaticallyRefreshingContents()を指定してください。
+#### インフィードAfiO広告の利用について
+- 自動更新に対応していないため、インフィードAfiO広告用のViewController内のMPAdViewインスタンスに対し、下記プロパティを割り当ててください。
+- サンプルswift
+```
+mopubView.stopAutomaticallyRefreshingContents()
+```
 
 ## その他、関連ドキュメント
 - [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
