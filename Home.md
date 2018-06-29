@@ -29,7 +29,7 @@ iOS 8.0 以降、 Xcode 9 以降
 - Bridging Header の設定 (Swift) （ mopub-ios-sdk導入後、 AMoAd SDK用に用意した Bridging Header に
 @import MoPub; を追加してください。　）
 
-### STEP3: MoPubAdapterの導入
+### STEP3: AMoAdMoPubAdapterの導入
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ### STEP4: MoPub管理画面での各種設定
