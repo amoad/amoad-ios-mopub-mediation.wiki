@@ -38,6 +38,7 @@ iOS 8.0 以降、 Xcode 9 以降
 ## 実装ガイド
 
 ### Adapterファイル一覧
+
 | 広告種類        | Classファイル名 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.swift |
@@ -45,9 +46,14 @@ iOS 8.0 以降、 Xcode 9 以降
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。<br/>
+- 実装については、AMoAdMoPubDemoを参考にしてください。
+
+- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+
 - インフィード AfiO広告は、自動更新に対応していないため、MPAdViewのstopAutomaticallyRefreshingContents()を指定してください。
+
 - 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+
 - [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
 
 ## その他、関連ドキュメント
