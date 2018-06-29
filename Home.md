@@ -37,7 +37,7 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ## 実装ガイド
 
-### 対応Adapter一覧
+### Adapterファイル一覧
 | 広告種類        | Classファイル名 |
 | ------------- |:-------------:|
 | インライン広告      | AMoAdMoPubAdapterBanner.swift |
