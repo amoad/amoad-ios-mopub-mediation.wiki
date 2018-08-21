@@ -33,6 +33,13 @@ iOS 8.0 以降、 Xcode 9 以降
 @import MoPub;
 ```
 
+#### Other Linker Flagsの設定
+TARGETS → Build Settings → Other Linker Flagsにおいて、
+```
+$(inherited) -ObjC -framework "MoPub"
+```
+を追加してください。
+
 ### STEP3: AMoAdMoPubAdapterの導入
 - Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
