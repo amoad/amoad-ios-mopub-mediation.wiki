@@ -23,9 +23,15 @@ iOS 8.0 以降、 Xcode 9 以降
 ## 事前準備
 
 ### STEP1: AMoAd SDKの導入
+
+- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+
 - [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
 
 ### STEP2: mopub-ios-sdkの導入
+
+- 詳しくは下記のリンク先の、mopub-ios-sdk > README.md をご参考にしてください。
+
 - [mopub-ios-sdk導入 参考](https://github.com/mopub/mopub-ios-sdk)
 
 #### Bridging Header の設定 (Swift)
