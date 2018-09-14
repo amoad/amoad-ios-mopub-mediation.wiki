@@ -74,11 +74,32 @@ $(inherited) -ObjC -framework "MoPub"
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
 
-#### インフィードAfiO広告の利用について
-- 自動更新に対応していないため、インフィードAfiO広告用のViewController内のMPAdViewインスタンスに対し、下記プロパティを割り当ててください。
-- サンプルswift
+### 初期設定
+
+AppDelegate > didFinishLaunchingWithOptionsにおいて、下記のコードを参考に初期化処理を記述してください。
+
 ```
-mopubView.stopAutomaticallyRefreshingContents()
+[swift]
+    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+        // Override point for customization after application launch.
+        let sdkConfig = MPMoPubConfiguration.init(adUnitIdForAppInitialization: "adUnitIdを指定してください")
+        sdkConfig.globalMediationSettings = [];
+        sdkConfig.mediatedNetworks = [];
+        sdkConfig.advancedBidders = nil;
+        MoPub.sharedInstance().initializeSdk(with: sdkConfig) {
+            print("SDK initialization complete")
+        }
+        return true
+    }
+```
+
+- adUnitIDの指定
+
+adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定してください。
+```
+[例、swift]
+let adUnitIDs = "管理画面から取得したAd unit IDを指定してください"
+interstitial = MPInterstitialAdController(forAdUnitId: adUnitIDs)
 ```
 
 ## その他、関連ドキュメント
