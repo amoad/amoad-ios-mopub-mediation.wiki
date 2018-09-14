@@ -18,6 +18,7 @@ iOS 8.0 以降、 Xcode 9 以降
 | インフィード AfiO広告 | ○ |
 | インタースティシャル AfiO広告 | ○ |
 | WebView広告 | |
+| Playable広告 | |
 
 ## 事前準備
 
