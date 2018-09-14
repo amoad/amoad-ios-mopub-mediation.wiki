@@ -55,9 +55,11 @@ $(inherited) -ObjC -framework "MoPub"
 
 ## 実装ガイド
 
-- 実装については、AMoAdMoPubDemoを参考にしてください。
+- 実装については、amoad-ios-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
 
-- 各Adapterファイルは、ご要望に応じて編集可能です。AMoAd広告に対するPropertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
+
+- AMoAd広告に対する各Propertyの割り当て、AMoAdSDK　Delegateメソッドからのmopub-ios-SDKのDelegateメソッドへの通知などは、自由にカスタマイズして使用する事が可能となっております。
 
 - 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
 
