@@ -101,15 +101,6 @@ AppDelegate > didFinishLaunchingWithOptions において、下記のコードを
     }
 ```
 
-- adUnitIDの指定
-
-adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定してください。
-```
-[例、swift]
-let adUnitIDs = "管理画面から取得したAd unit IDを指定してください"
-let interstitial = MPInterstitialAdController(forAdUnitId: adUnitIDs)
-```
-
 ### バナー広告に関して
 
 #### ローテーションについて
