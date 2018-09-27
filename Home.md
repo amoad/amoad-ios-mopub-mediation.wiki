@@ -55,15 +55,23 @@ $(inherited) -ObjC -framework "MoPub"
 
 ## 実装ガイド
 
-- 実装については、amoad-ios-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
+- メディエーションの基本仕様として、
+
+各ViewControllerにおいて MoPub iOS SDK を利用して広告枠を作成する。  
+作成した広告枠をload -> CustomEventClass がcallされる。  
+AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となっております。  
+
+- 実装に関しましては、下記リンク先の、MoPub iOS SDK チュートリアル、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+
+- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
+
+- [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
+
+- また、amoad-ios-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
 
 - Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
 
-- AMoAd広告に対する各Propertyの割り当て、AMoAdSDK　Delegateメソッドからのmopub-ios-SDKのDelegateメソッドへの通知などは、自由にカスタマイズして使用する事が可能となっております。
-
-- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
-
-- [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
+- AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
 
 ### Adapterファイル一覧
 
@@ -76,7 +84,7 @@ $(inherited) -ObjC -framework "MoPub"
 
 ### 初期設定
 
-AppDelegate > didFinishLaunchingWithOptionsにおいて、下記のコードを参考に初期化処理を記述してください。
+AppDelegate > didFinishLaunchingWithOptions において、下記のコードを参考に初期化処理を記述してください。
 
 ```
 [swift]
@@ -99,24 +107,25 @@ adUnitIDには、MoPub管理画面で登録した広告ユニットIDを指定�
 ```
 [例、swift]
 let adUnitIDs = "管理画面から取得したAd unit IDを指定してください"
-interstitial = MPInterstitialAdController(forAdUnitId: adUnitIDs)
+let interstitial = MPInterstitialAdController(forAdUnitId: adUnitIDs)
 ```
 
 ### バナー広告に関して
 
 #### ローテーションについて
-- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。（MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。）
+- AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
+MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。  
 
 ### インフィードAfio広告に関して
 
 - MPAdView、MPBannerCustomEventを利用した、バナー広告としての配信となります。
-- MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。（手動update・clearには対応しておりません。）
-- 使用するxibのファイル名を、MoPub管理画面 > Networks > Networkを選択 > Manage Network > App & ad unit setupにおいて、Custom Event Class Data欄にjsonのフォーマットで登録し、CustomEventに渡す仕様となります。
+- MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。
+- 使用するxibファイル名を、MoPub管理画面 > Networks > Networkを選択 > Manage Network > App & ad unit setupにおいて、Custom Event Class Data欄にjsonのフォーマットで登録し、CustomEventに渡す仕様となります。
 
 ```
 [例、json]
 {
-  "sid": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "sid": "AMoAd管理画面で取得したsid",
   "file": "AfioView"
 }
 ```
