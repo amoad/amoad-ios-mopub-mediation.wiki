@@ -21,7 +21,7 @@
 | インフィード AfiO広告 | Banner320x50 |
 | インタースティシャル AfiO広告 | Fullscreen |
 
-・ad unit作成後、表示されるAd unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）<br/>
+・ad unit作成後、表示されるAd unit IDを控えてください。（mediation実装時に、adUnitIdとして利用します。）  
 
 ## Networksの登録
 
