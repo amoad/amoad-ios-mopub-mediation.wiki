@@ -38,7 +38,7 @@
 ### App & ad unit setup
 
 - Networks > 作成したNetworkを選択　> Manage Network > App & ad unit setupにおいて、  
-Custom Event Class　・ Custom Event Class Dataの登録を行ってください。
+Custom Event Class ・ Custom Event Class Dataの登録を行ってください。
 
 - Custom Event Class に該当する CustomEventClass名を指定してください。
 - Custom Event Class Dataにはjsonフォーマットでデータを登録してください。
