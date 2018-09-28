@@ -87,6 +87,8 @@ $(inherited) -ObjC -framework "MoPub"
 
 ### 初期設定
 
+- 初期設定については [MoPub iOS SDK > MoPub SDK Initialization](https://developers.mopub.com/docs/ios/initialization/) を参考に実装してください。  
+
 AppDelegate > didFinishLaunchingWithOptions において、下記のコードを参考に初期化処理を記述してください。
 
 ```
@@ -106,20 +108,33 @@ AppDelegate > didFinishLaunchingWithOptions において、下記のコードを
 
 ### バナー広告に関して
 
-#### ローテーションについて
+- [MoPub iOS SDK > Banner Ads](https://developers.mopub.com/docs/ios/banner/) を参考に実装してください。
+
 - AMoAd 管理画面の枠の設定で、「自動更新間隔(秒)」を 0 に設定してください。  
 MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。  
 
+### インターステイシャル広告に関して
+
+- [MoPub iOS SDK > Interstitial Ads](https://developers.mopub.com/docs/ios/interstitial/) を参考に実装してください。
+
 ### インフィードAfio広告に関して
+
+- [MoPub iOS SDK > Banner Ads](https://developers.mopub.com/docs/ios/banner/) を参考に実装してください。
 
 - MPAdView、MPBannerCustomEventを利用した、バナー広告としての配信となります。
 - MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh intervalで設定した値でのローテーション間隔となります。
-- 使用するxibファイル名を、MoPub管理画面 > Networks > Networkを選択 > Manage Network > App & ad unit setupにおいて、Custom Event Class Data欄にjsonのフォーマットで登録し、CustomEventに渡す仕様となります。
+- 使用する xibファイル名を MoPub管理画面 > Networks > Networkを選択 > Manage Network > App & ad unit setupにおいて Custom Event Class Data欄に jsonフォーマットで登録し、CustomEventClassに渡す仕様となります。
 
 ```
-[例、json]
+[例、json （fileの拡張子の指定は必要ありません）]
 {
-  "sid": "AMoAd管理画面で取得したsid",
+  "sid": "AMoAd広告枠sid",
   "file": "AfioView"
 }
 ```
+
+### インターステイシャルAfio広告に関して
+
+- [MoPub iOS SDK > Interstitial Ads](https://developers.mopub.com/docs/ios/interstitial/) を参考に実装してください。
+
+- 実装に関しては amoad-ios-mopub-mediation > AMoAdMoPubDemoを参考に実装してください。
