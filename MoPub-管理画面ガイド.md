@@ -1,6 +1,6 @@
 ## MoPub 管理画面
 
-[MoPub管理画面リンク](https://www.mopub.com/)
+[MoPub管理画面リンク](https://app.mopub.com)
 
 ## STEP1 Appの登録
 
