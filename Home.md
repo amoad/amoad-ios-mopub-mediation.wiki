@@ -61,32 +61,29 @@ $(inherited) -ObjC -framework "MoPub"
 
 ## 実装ガイド
 
-- メディエーションの基本仕様として、
+### メディエーションの仕様について
 
-各ViewControllerにおいて MoPub iOS SDK を利用して広告枠を作成する。  
-作成した広告枠をload -> CustomEventClass がcallされる。  
-AMoAd SDKを利用してAMoAd広告枠を作成といった仕様となっております。  
+1. ViewControllerにおいて MoPub iOS SDK を利用して広告枠を作成する。  
+2. 作成した広告枠をload -> CustomEventClass がcallされる。  
+3. CustomEventClassにおいて AMoAd SDK を利用してAMoAd広告枠が作成される。  
+上記のような流れになっております。  
 
-- 実装に関しましては、下記リンク先の、MoPub iOS SDK チュートリアル、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+- 詳しくは [MoPub iOS SDK](https://developers.mopub.com/docs/ios/) ・
+ [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki) を参考にしてください。
 
-- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
+- また amoad-ios-mopub-mediation > AMoAdMoPubDemoを参考に実装してください。
 
-- [AMoAd SDK for iOS Wiki](https://github.com/amoad/amoad-ios-sdk/wiki)
+- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。  
+広告枠に対するプロパティの割り当てなど、必要に応じて編集し使用してください。
 
-- また、amoad-ios-mopub-mediation内の、AMoAdMoPubDemoを参考にしてください。
+### CustomEventClass一覧
 
-- Modulesの各CustomEventClassファイルは、ご要望に応じて編集可能となっております。
-
-- AMoAd広告に対する各Propertyの割り当てなど、自由にカスタマイズして使用する事が可能となっております。
-
-### Adapterファイル一覧
-
-| 広告種類        | Classファイル名 |
+| 広告種類        | CustomEventClass名 |
 | ------------- |:-------------:|
-| インライン広告      | AMoAdMoPubAdapterBanner.swift |
-| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial.swift |
-| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio.swift |
-| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio.swift |
+| インライン広告      | AMoAdMoPubAdapterBanner |
+| インターステイシャル広告 | AMoAdMoPubAdapterInterstitial |
+| インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio |
+| インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio |
 
 ### 初期設定
 
