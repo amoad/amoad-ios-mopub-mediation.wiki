@@ -49,3 +49,5 @@ Custom Event Class　・ Custom Event Class Dataの登録を行ってくださ�
 | インターステイシャル広告 | AMoAdMoPubAdapterInterstitial | {"sid": "AMoAd広告枠sidを入力してください"} |
 | インフィード AfiO広告 | AMoAdMoPubAdapterInfeedAfio | {"sid": "AMoAd広告枠sidを入力してください",　"file": "xibのファイル名を入力してください"} |
 | インタースティシャル AfiO広告 | AMoAdMoPubAdapterInterstitialAfio | {"sid": "AMoAd広告枠sidを入力してください"} |
+
+- その他、詳しくは [MoPub iOS SDK > Getting Started](https://developers.mopub.com/docs/ios/getting-started/) を参考にしてください。
