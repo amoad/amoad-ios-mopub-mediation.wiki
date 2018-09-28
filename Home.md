@@ -24,34 +24,40 @@ iOS 8.0 以降、 Xcode 9 以降
 
 ### STEP1: AMoAd SDKの導入
 
-- 詳しくは下記のリンク先の、amoad-ios-sdk概要・実装ガイドをご参考にしてください。
+- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89) を参考に amoad-ios-sdk を導入してください。
 
-- [AMoAd SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)
+### STEP2: MoPub iOS SDKの導入
 
-### STEP2: mopub-ios-sdkの導入
-
-- 詳しくは下記のリンク先の、mopub-ios-sdk > README.md をご参考にしてください。
-
-- [mopub-ios-sdk導入 参考](https://github.com/mopub/mopub-ios-sdk)
+- [MoPub iOS SDK > Getting Started](https://developers.mopub.com/docs/ios/getting-started/) を参考に MoPub iOS SDK を導入してください。
 
 #### Bridging Header の設定 (Swift)
-- mopub-ios-sdk導入後、 Bridging Headerに下記コードを追加しimportしてください。
+
+- MoPub iOS SDK 導入後 Bridging Headerに下記コードを追加しimportしてください。
+
 ```
 @import MoPub;
 ```
 
 #### Other Linker Flagsの設定
+
 TARGETS → Build Settings → Other Linker Flagsにおいて、
+
 ```
 $(inherited) -ObjC -framework "MoPub"
 ```
 を追加してください。
 
 ### STEP3: AMoAdMoPubAdapterの導入
-- Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
+
+- Project Navigator を開き、 amoad-ios-mopub-mediation > Modules フォルダ以下のファイルをすべてドラッグ＆ドロップしてください。
 
 ### STEP4: MoPub管理画面での各種設定
-- [MoPub管理画面ガイド]( MoPub-管理画面ガイド )
+
+- 詳しくは [MoPub管理画面ガイド]( MoPub-管理画面ガイド ) を参考にしてください。
+
+## その他、関連ドキュメント
+
+- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
 
 ## 実装ガイド
 
@@ -120,6 +126,3 @@ MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh interval�
   "file": "AfioView"
 }
 ```
-
-## その他、関連ドキュメント
-- [MoPub iOS SDK](https://developers.mopub.com/docs/ios/)
