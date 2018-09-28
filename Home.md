@@ -137,4 +137,4 @@ MoPub管理画面 > Apps > Ad unitsを選択 > Edit ad unit > Refresh interval�
 
 - [MoPub iOS SDK > Interstitial Ads](https://developers.mopub.com/docs/ios/interstitial/) を参考に実装してください。
 
-- 実装に関しては amoad-ios-mopub-mediation > AMoAdMoPubDemoを参考に実装してください。
+#### 実装に関しては amoad-ios-mopub-mediation > AMoAdMoPubDemoを参考に実装してください。
